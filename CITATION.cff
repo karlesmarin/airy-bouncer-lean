@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "The Airy function and the quantum bouncer, machine-checked in Lean 4"
+authors:
+  - family-names: "Marín Muñoz"
+    given-names: "Carles"
+    orcid: "https://orcid.org/0009-0007-5637-9688"
+type: software
+license: Apache-2.0
+repository-code: "https://github.com/karlesmarin/airy-bouncer-lean"
+keywords:
+  - "Airy function"
+  - "quantum bouncer"
+  - "qBounce"
+  - "Sturm oscillation"
+  - "entire function"
+  - "recessive solution"
+  - "Lean 4"
+  - "Mathlib"
+  - "formal verification"
+doi: 10.5281/zenodo.20787671
+preferred-citation:
+  type: article
+  title: "How a Falling Particle Counts Its Floors: the Airy function as a verified entire solution of y''=xy, its oscillation, and the quantum-bouncer spectrum, machine-checked in Lean 4"
+  authors:
+    - family-names: "Marín Muñoz"
+      given-names: "Carles"
+      orcid: "https://orcid.org/0009-0007-5637-9688"
+  year: 2026
+  doi: 10.5281/zenodo.20787671
