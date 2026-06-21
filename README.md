@@ -46,6 +46,32 @@ the DLMF asymptotic match, the neutron energy levels) were cross-checked in `mpm
 (`validate_airy.sage`) before and after they were proved. Run via
 `docker run --rm -v "$PWD:/work" sagemath/sagemath sage /work/validate_airy.sage`.
 
+## References — the two worlds this joins
+
+This development sits on a bridge. On one side is the **mathematics** of the Airy function; on the
+other, a **real experiment** with falling neutrons. The Lean proof is the girder between them: it
+certifies that the heights a gravitationally bound neutron may occupy are exactly the (negatives of the)
+zeros of Airy. So a fact proved about a power series *inside the kernel* is the same fact a spectrometer
+measures *in the lab* — the theorem and the apparatus resolve one and the same discrete spectrum, which
+this development proves to be infinite.
+
+**The mathematics (theory).**
+- O. Vallée & M. Soares, *Airy Functions and Applications to Physics*, 2nd ed., Imperial College Press /
+  World Scientific (2010). DOI [10.1142/p709](https://doi.org/10.1142/p709). — the standard reference on
+  the Airy function and its appearances across physics.
+
+**The physics (experiment).**
+- V. V. Nesvizhevsky *et al.*, *Quantum states of neutrons in the Earth's gravitational field*, Nature
+  **415**, 297 (2002). DOI [10.1038/415297a](https://doi.org/10.1038/415297a). — the first observation
+  of gravitationally bound quantum states of the neutron (GRANIT).
+- T. Jenke *et al.*, *Realization of a gravity-resonance-spectroscopy technique*, Nature Physics **7**,
+  468 (2011). DOI [10.1038/nphys1970](https://doi.org/10.1038/nphys1970). — **qBounce**: driving
+  transitions between those gravitational levels.
+
+The bouncer theorem in `AiryReal.lean` is the meeting point: what these experiments measure as the rungs
+of a neutron's ladder, the kernel here proves to be the zero set of an entire function — and proves that
+there are infinitely many of them.
+
 ## License & citation
 
 Code: Apache-2.0. Paper PDFs: CC-BY-4.0. See `CITATION.cff`.
