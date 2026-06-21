@@ -1,4 +1,6 @@
-/- M1b — the real Airy function as an entire function (the convergence layer).
+/- AiryReal.lean — the real Airy function as an entire function (the convergence layer).
+
+   Author: Carles Marín  <karlesmarin@gmail.com>   (with Claude, Anthropic, as assistant)
 
    Companion to `Airy.lean` (M0+M1, the ODE y''=xy at the PowerSeries/coefficient level).
    Here we build the genuine real-analytic object `F : ℝ → ℝ`, `F = ∑ aₙ xⁿ`, and prove it is

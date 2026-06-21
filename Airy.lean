@@ -1,4 +1,8 @@
-/- Stage-0: the Airy function in Lean (first-in-ITP target).  Motivation: the quantum bouncer
+/- Airy.lean — the Airy function in Lean (first-in-ITP target): the recurrence and the power-series ODE.
+
+   Author: Carles Marín  <karlesmarin@gmail.com>   (with Claude, Anthropic, as assistant)
+
+   Motivation: the quantum bouncer
    H = −(ℏ²/2m)∂² + mgx on [0,∞), ψ(0)=0 → energies = zeros of Ai = neutron gravitational levels (qBounce).
 
    y'' = x y.  Power-series solution y=Σ cₖ xᵏ ⟹ (k+2)(k+1)c_{k+2} = c_{k-1}, c₂=0.
